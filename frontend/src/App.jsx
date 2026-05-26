@@ -11,7 +11,7 @@ const [data,setData]=useState(null)
 
 const fetchWeather=async()=>{
 try{
-const res=await axios.get(`http://localhost:5000/weather/${city}`)
+const res=await axios.get(`https://lite-sunner.onrender.com/weather/${city}`)
 setData(res.data)
 }catch(err){
 console.log(err)
