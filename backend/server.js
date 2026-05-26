@@ -7,7 +7,11 @@ dotenv.config()
 
 const app=express()
 
-app.use(cors())
+app.use(cors({
+  origin: ['https://lite-sunner.vercel.app', 'http://localhost:5173', 'http://localhost:3000'],
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization']
+}))
 app.use(express.json())
 
 const PORT=process.env.PORT || 5000
